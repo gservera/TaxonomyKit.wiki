@@ -24,7 +24,7 @@ Copy and paste the following line into the Xcode window:
     
     
     github "tadija/AEXML"
-    github "gservera/TaxonomyKit" ~> 1.0
+    github "gservera/TaxonomyKit" ~> 1.1
 
 > You shouldn’t use TextEdit to edit the pod file because TextEdit likes to replace standard quotes with more graphically appealing quotes. This can cause Carthage to get confused and display errors, so it’s best to just use Xcode or another programming text editor.
 
